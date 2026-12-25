@@ -1,10 +1,12 @@
-# 死侍改写复联5剧本 | Deadpool Rewrites Avengers 5
+# 死侍改写复联5剧本
+
+**Deadpool Rewrites Avengers 5**
 
 作者 / Author: 伊斯特思百德 (East Thsbed)
 
-这是作者创作的非官方漫威同人小说（原版97章），供免费在线阅读。并非漫威官方作品、泄露剧本或真实电影情节。原版中文保持不变。英文版为 AI 辅助翻译。
+本作品是伊斯特思百德个人原创改编的非官方漫威同人小说（原版97章），供免费在线阅读。并非漫威官方作品、泄露剧本或真实电影情节。原版中文保持不变。英文版为 AI 辅助翻译。
 
-This is an unofficial Marvel fan-fiction novel, not an official screenplay, leak, or account of the film. The original Chinese edition contains 97 chapters and is preserved as written. An AI-assisted English translation accompanies it. Marvel characters and other third-party intellectual property remain with their respective rights holders. Public availability does not grant a license to third-party intellectual property.
+This is an original personal fan adaptation featuring Marvel characters, not an official screenplay, leak, or account of the film. The original Chinese edition contains 97 chapters and is preserved as written. An AI-assisted English translation accompanies it. Marvel characters and other third-party intellectual property remain with their respective rights holders. Public availability does not grant a license to third-party intellectual property.
 
 ## 中文原版 / Original Chinese edition
 
